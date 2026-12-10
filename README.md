@@ -7,6 +7,8 @@ I’m an undergraduate at Jinan University studying foundation models, optimizat
 
 ## Learn · 理论与学习记录
 
+[AI Foundations · 理论笔记](https://github.com/Rant-yang/AI-Foundations) collects my Chinese study notes on Transformer reasoning, post-training signals, and the transition from Gaussian diffusion to masked language generation.
+
 [AI Security Learning: Zero to One](https://github.com/Rant-yang/ai-security-learning-zero-to-one) is my learning journal for AI security. Start with the BGP anomaly detection study to see how I compared alerts from learned route representations with explanations from routing rules.
 
 My broader interests include Transformer architectures, parameter-efficient fine-tuning, post-training, and diffusion models. For a public example of how those interests carry over to robotics, see my [notes on observations, flow matching, and action chunks](https://github.com/Rant-yang/Embodied-AI-Exploration/tree/main/learning-notes).
